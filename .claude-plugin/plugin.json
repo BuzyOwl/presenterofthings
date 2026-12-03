@@ -1,8 +1,8 @@
 {
   "name": "presenterofthings",
-  "version": "1.6.0",
-  "description": "Build, review and polish live, interactive presentations in PresenterOfThings: the full design playbook (add the PresenterOfThings connector once; the plugin has none of its own).",
+  "version": "2.0.0",
+  "description": "Adds the PresenterOfThings connector: build and edit live, interactive presentations from Claude. Sign in once with your PresenterOfThings account.",
   "author": { "name": "Maker of Things" },
-  "homepage": "https://maker-of-things.pages.dev/presenter.html",
-  "privacyPolicyUrl": "https://maker-of-things.pages.dev/privacy.html"
+  "homepage": "https://makerofthings.si/connect.html",
+  "privacyPolicyUrl": "https://makerofthings.si/privacy.html"
 }

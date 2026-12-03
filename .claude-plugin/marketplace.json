@@ -1,12 +1,12 @@
 {
   "name": "presenterofthings",
   "owner": { "name": "Maker of Things" },
-  "description": "PresenterOfThings for Claude: the deck-design playbook (add the connector once).",
+  "description": "PresenterOfThings for Claude: adds the connector.",
   "plugins": [
     {
       "name": "presenterofthings",
       "source": "./",
-      "description": "Build, review and polish live, interactive presentations in PresenterOfThings: the full design playbook (add the PresenterOfThings connector once; the plugin has none of its own)."
+      "description": "Adds the PresenterOfThings connector (https://relay.makerofthings.si/mcp). Sign in once with your PresenterOfThings account."
     }
   ]
 }
