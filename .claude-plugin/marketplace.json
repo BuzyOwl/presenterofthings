@@ -1,0 +1,12 @@
+{
+  "name": "presenterofthings",
+  "owner": { "name": "Maker of Things" },
+  "description": "PresenterOfThings for Claude: adds the connector.",
+  "plugins": [
+    {
+      "name": "presenterofthings",
+      "source": "./",
+      "description": "Adds the PresenterOfThings connector (https://relay.makerofthings.si/mcp). Sign in once with your PresenterOfThings account."
+    }
+  ]
+}

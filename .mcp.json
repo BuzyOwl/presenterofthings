@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "presenterofthings": { "type": "http", "url": "https://relay.makerofthings.si/mcp" }
+  }
+}
